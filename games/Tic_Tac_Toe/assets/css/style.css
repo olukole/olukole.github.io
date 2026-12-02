@@ -1,24 +1,24 @@
 /* Color Variables and Theme Settings */
 :root {
-  --main-color: #00bcd4;
-  /* Cyan - Primary accent color */
-  --complementary-color: #edc964;
-  /* Gold - Secondary accent color */
-  --bg-color: #121212;
-  /* Dark background */
-  --second-bg-color: #b8c7e0;
-  /* Light blue - Alternative background */
-  --third-bg-color: linear-gradient(135deg, #1e1e1e, #2a2a2a);
-  /* Gradient for cards */
-  --text-color: #ffffff;
-  /* White text */
+  --main-color: #6366f1;
+  /* Indigo - Primary accent color */
+  --complementary-color: #8b5cf6;
+  /* Violet - Secondary accent color */
+  --bg-color: #fcfcfc;
+  /* Alabaster white background */
+  --second-bg-color: #f4f4f5;
+  /* Slate-100 background */
+  --third-bg-color: linear-gradient(135deg, #ffffff, #f4f4f5);
+  /* Light gradient for cards */
+  --text-color: #0f172a;
+  /* Slate-900 text */
 }
 
 /* Basic Page Setup */
 body {
   background: var(--bg-color);
   color: var(--text-color);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Inter', sans-serif;
   min-height: 100vh;
   margin: 0;
   padding: 20px;
@@ -99,7 +99,8 @@ body {
   padding: 20px;
   background: var(--third-bg-color);
   border-radius: 15px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  border: 1px solid rgba(15, 23, 42, 0.06);
 }
 
 /* Individual Cell Styling */
@@ -113,15 +114,15 @@ body {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(15, 23, 42, 0.02);
   transition: all 0.3s ease;
 }
 
 /* Cell Hover Effects */
 .cell:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.05);
   transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
 }
 
 /* Game Status Display */
@@ -132,8 +133,9 @@ body {
   padding: 15px;
   background: var(--third-bg-color);
   border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
   color: var(--text-color);
+  border: 1px solid rgba(15, 23, 42, 0.06);
 }
 
 /* Button Container Layout */
@@ -170,8 +172,9 @@ body {
 }
 
 .home-btn {
-  background-color: #4CAF50;
-  color: var(--text-color);
+  background-color: #1e293b;
+  color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
 }
 
 /* Button Hover Effects */
@@ -186,12 +189,12 @@ body {
 /* Player Markers (X and O) */
 .x-mark {
   color: var(--main-color);
-  text-shadow: 0 0 10px rgba(0, 188, 212, 0.5);
+  text-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
 }
 
 .o-mark {
   color: var(--complementary-color);
-  text-shadow: 0 0 10px rgba(237, 201, 100, 0.5);
+  text-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
 }
 
 /* Score Section Styling */
@@ -240,7 +243,7 @@ body {
 
 /* Table Header Styling */
 .score-table th {
-  background-color: rgba(0, 188, 212, 0.2);
+  background-color: rgba(139, 92, 246, 0.2);
   color: var(--main-color);
   font-weight: 600;
   text-transform: uppercase;

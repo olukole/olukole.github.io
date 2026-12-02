@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7B7QV1RWB0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-7B7QV1RWB0");
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olukole's Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet" />
+  <meta name="theme-color" content="#080808" />
+</head>
+
+<body>
+  <header class="header">
+    <a href="#home" class="logo">Olukole
+      <span>Solabi</span>
+    </a>
+
+    <i class="bx bx-menu" id="menu-icon"></i>
+
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#pictures">Pictures</a>
+      <a href="#faq">FAQ</a>
+      <!-- <a href="#education">Education</a> -->
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="glow-blob glow-blob--1"></div>
+    <div class="glow-blob glow-blob--2"></div>
+    <div class="home-inner">
+      <div class="home-content">
+        <div class="badge"><span class="badge-dot"></span> Available for opportunities</div>
+        <h1>Olukole <span>Solabi</span></h1>
+        <h3 class="text-animation"><span></span></h3>
+        <p>
+          Pursuing a master's degree in computer science with experience in
+          projects relating to developing, debugging, and testing software. I am
+          skilled in Java, JavaScript, HTML, CSS, and SQL, Python, C++, and
+          others.
+        </p>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/olukole/" target="_blank"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/olukole" target="_blank"><i class="bx bxl-github"></i></a>
+        </div>
+
+        <div class="btn-group">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="#projects" class="btn btn-outline">Selected Work</a>
+          <a class="btn btn-outline" onclick="downloadResume()">Resume</a>
+        </div>
+        <div class="btn-group btn-group--secondary">
+          <a href="/games/Tic_Tac_Toe/Tic_Tac_Toe.html" class="btn btn-outline">Tic Tac Toe</a>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <div class="home-img-frame">
+          <img src="assets/images/dp2.jpg" alt="Olukole Solabi" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <p class="section-label">Work</p>
+      <h2 class="heading">Selected Projects</h2>
+      <p class="section-desc">A collection of software, games, and web projects I've built across school and personal
+        work.</p>
+    </div>
+    <div class="projects-container">
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-tag">Web & API</span>
+          <h4>E-commerce Food Website</h4>
+        </div>
+        <p>
+          A system that allows users to choose food and quantity to order online,
+          with a functioning checkout system based on the Stripe API.
+        </p>
+        <a href="https://bellachow.biz" target="_blank" class="project-card__footer">
+          <span>Visit Website</span>
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </article>
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-tag">Mobile Game / Unity</span>
+          <h4>Dragon Tap</h4>
+        </div>
+        <p>
+          A 2D mobile game created using Unity, where the player taps the screen
+          to move and avoid obstacles.
+        </p>
+        <a href="https://github.com/olukole/Dragon-Tap" target="_blank" class="project-card__footer">
+          <span>View Source</span>
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </article>
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-tag">Python & ML</span>
+          <h4>Movie Recommendation System</h4>
+        </div>
+        <p>
+          Recommends movies to users based on their preferences. Built with Python.
+        </p>
+        <a href="https://github.com/olukole/Movie-Recommendation" target="_blank" class="project-card__footer">
+          <span>View Source</span>
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </article>
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-tag">Java / SQL</span>
+          <h4>Library Management System</h4>
+        </div>
+        <p>
+          Lets users track borrowed books, returns, and available inventory.
+        </p>
+        <a href="https://github.com/olukole/omdb" target="_blank" class="project-card__footer">
+          <span>View Source</span>
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </article>
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-tag">C++ / Simulation</span>
+          <h4>College Simulator</h4>
+        </div>
+        <p>
+          A game with a fully functioning dorm system. Students can enroll in
+          classes, get jobs, and use the store system. Built with C++.
+        </p>
+        <div class="project-card__footer" style="cursor: default; opacity: 0.7;">
+          <span>Academic Project</span>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-tag">Solidity / Blockchain</span>
+          <h4>Code Review DAPP</h4>
+        </div>
+        <p>
+          A DAPP where users submit code for review by other users. Built with Solidity.
+        </p>
+        <div class="project-card__footer" style="cursor: default; opacity: 0.7;">
+          <span>Academic Project</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="toolkit" id="toolkit">
+    <div class="section-header section-header--center">
+      <span class="badge-tag">Technical Skills</span>
+      <h2 class="heading">My Toolkit</h2>
+      <p class="section-desc">
+        I'm proficient in a wide range of languages and frameworks that allow me to tackle diverse technical challenges.
+      </p>
+      <div class="toolkit-cta">
+        <button class="btn btn-dark" onclick="downloadResume()">Download Resume</button>
+      </div>
+    </div>
+
+    <div class="toolkit-grid">
+      <div class="toolkit-card">
+        <div class="toolkit-card__img">
+          <img src="assets/images/toolkit_software_dev.png" alt="Software Development" />
+        </div>
+        <h3>Software Development</h3>
+        <p>Proficient in Java, Python, and C++ for building robust applications and system architectures.</p>
+      </div>
+
+      <div class="toolkit-card">
+        <div class="toolkit-card__img">
+          <img src="assets/images/toolkit_web_dev.png" alt="Web Design & Dev" />
+        </div>
+        <h3>Web Design & Dev</h3>
+        <p>Building modern, responsive web experiences using JavaScript, HTML, and CSS.</p>
+      </div>
+
+      <div class="toolkit-card">
+        <div class="toolkit-card__img">
+          <img src="assets/images/toolkit_game_design.png" alt="Game Engine Design" />
+        </div>
+        <h3>Game Engine Design</h3>
+        <p>Creating interactive 2D environments and mechanics using Unity.</p>
+      </div>
+
+      <div class="toolkit-card">
+        <div class="toolkit-card__img">
+          <img src="assets/images/toolkit_blockchain.png" alt="Blockchain & Dapps" />
+        </div>
+        <h3>Blockchain & Dapps</h3>
+        <p>Developing decentralized applications with Solidity and smart contract integration.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pictures" id="pictures">
+    <div class="section-header">
+      <p class="section-label">Gallery</p>
+      <h2 class="heading">Pictures</h2>
+      <p class="section-desc">Moments from graduations, events, and day-to-day life.</p>
+    </div>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="assets/images/display1.jpg" alt="Olukole Solabi" />
+        </div>
+        <div class="swiper-slide">
+          <img src="assets/images/display2.jpg" alt="Olukole Solabi" />
+        </div>
+        <div class="swiper-slide">
+          <img src="assets/images/display3.jpg" alt="Olukole Solabi" />
+        </div>
+        <div class="swiper-slide">
+          <img src="assets/images/display4.jpg" alt="Olukole Solabi" />
+        </div>
+        <div class="swiper-slide">
+          <img src="assets/images/display5.jpg" alt="Olukole Solabi" />
+        </div>
+        <div class="swiper-slide">
+          <img src="assets/images/display6.jpg" alt="Olukole Solabi" />
+        </div>
+        <div class="swiper-slide">
+          <img src="assets/images/display7.jpg" alt="Olukole Solabi" />
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="glow-blob glow-blob--2"></div>
+    <div class="faq-container">
+      <div class="section-header section-header--center">
+        <span class="badge-tag">FAQ</span>
+        <h2 class="heading">Questions & Answers</h2>
+        <p class="section-desc">Frequently asked questions about my background, process, and technical experience.</p>
+      </div>
+
+      <div class="faq-tabs">
+        <button class="faq-tab active" data-tab="general">General</button>
+        <button class="faq-tab" data-tab="experience">Process & Work</button>
+      </div>
+
+      <div class="faq-content active" id="faq-general">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your primary tech stack?</span>
+            <i class="bx bx-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>I am highly proficient in Java, Python, C++, and JavaScript (HTML/CSS). I also work with database systems
+              (SQL) and blockchain technologies (Solidity for smart contracts).</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your educational background?</span>
+            <i class="bx bx-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>I am currently pursuing a Master's degree in Computer Science at Metro State University, having
+              previously completed my Bachelor of Computer Science there. I have also worked as a Professor's Assistant.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Are you available for freelance or full-time opportunities?</span>
+            <i class="bx bx-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! I am actively looking for new opportunities in software development, web development, data analysis,
+              and game engine development. Please reach out via the contact form below.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-content" id="faq-experience">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do you approach a new software project?</span>
+            <i class="bx bx-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>I begin by gathering requirements and modeling systems/architectures. I then build components modularly
+              using object-oriented principles, write unit tests, and perform thorough manual testing to ensure
+              reliability.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What type of game engines do you work with?</span>
+            <i class="bx bx-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>I primarily use Unity for building 2D and mobile games (like Dragon Tap). I write script behavior in C#
+              and build mechanics using rigidbodies, colliders, and UI managers.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your experience with DApp development?</span>
+            <i class="bx bx-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>I develop decentralized applications using Solidity for smart contract logic. I have built projects like
+              a decentralized Code Review platform, ensuring secure access controls and functional state variables.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-layout">
+      <div class="contact-info-panel">
+        <span class="badge-tag">Get in touch</span>
+        <h2 class="heading">Let's collaborate</h2>
+        <p class="section-desc">
+          Have a question or want to work together? Send a message and I'll get back to you.
+        </p>
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <i class="bx bx-envelope"></i>
+            <span>olukolesolabi@gmail.com</span>
+          </div>
+          <div class="contact-detail-item">
+            <i class="bx bx-map"></i>
+            <span>Minnesota, USA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="a55f4fb7-bed2-4c4a-ac47-9c2c9511fcd5" />
+          <input type="checkbox" name="botcheck" class="hidden" style="display: none" />
+
+          <div class="input-group">
+            <div class="input-box">
+              <input type="text" name="name" placeholder="Full Name" required />
+            </div>
+            <div class="input-box">
+              <input type="email" name="email" placeholder="Email Address" required />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-box">
+              <input type="number" name="number" placeholder="Phone Number" />
+            </div>
+            <div class="input-box">
+              <input type="text" name="text" placeholder="Subject" />
+            </div>
+          </div>
+
+          <div class="input-group2">
+            <textarea name="Message" cols="30" rows="6" placeholder="Your Message" required></textarea>
+            <input type="submit" value="Send Message" class="btn btn-primary" />
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="social">
+      <a href="https://www.linkedin.com/in/olukole/" target="_blank"><i class="bx bxl-linkedin"></i></a>
+      <a href="https://github.com/olukole" target="_blank"><i class="bx bxl-github"></i></a>
+      <!-- <a href="https://www.instagram.com/kolino11/" target="_blank"
+          ><i class="bx bxl-instagram"></i
+        ></a> -->
+    </div>
+
+    <ul class="list">
+      <li>
+        <a href="#home">Home</a>
+      </li>
+
+      <li>
+        <a href="#projects">Projects</a>
+      </li>
+
+      <li>
+        <a href="#toolkit">Toolkit</a>
+      </li>
+
+      <li>
+        <a href="#pictures">Pictures</a>
+      </li>
+
+      <li>
+        <a href="#faq">FAQ</a>
+      </li>
+
+      <li>
+        <a href="#contact">Contact</a>
+      </li>
+    </ul>
+    <p class="copyright">© Olukole Solabi | All rights reserved</p>
+  </footer>
+
+  <button id="backToTopBtn" title="Go to top">
+    <i class="bx bxs-chevron-up-circle"></i>
+  </button>
+  <script src="assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+
+</html>
